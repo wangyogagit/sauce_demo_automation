@@ -1,0 +1,5 @@
+2025-10-24 22:25:13,267 - INFO - ====== WebDriver manager ======
+2025-10-24 22:25:15,715 - INFO - Get LATEST geckodriver version for None firefox
+2025-10-24 22:25:16,816 - INFO - Getting latest mozilla release info for v0.36.0
+2025-10-24 22:25:17,919 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-win64.zip
+2025-10-24 22:25:19,908 - INFO - Driver downloading response is 200

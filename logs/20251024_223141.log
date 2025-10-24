@@ -1,0 +1,183 @@
+2025-10-24 22:31:41,896 - INFO - ====== WebDriver manager ======
+2025-10-24 22:31:43,029 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:31:45,630 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:31:59,796 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:32:00,952 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:32:09,290 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:32:09,386 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:32:09,466 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:32:09,582 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:32:09,645 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:32:16,027 - INFO - ====== WebDriver manager ======
+2025-10-24 22:32:17,211 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:32:18,253 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:32:19,102 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:32:20,260 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:32:23,879 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:32:23,974 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:32:24,037 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:32:24,153 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:32:24,219 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:32:24,286 - INFO - Clicking element: ('id', 'checkout')
+2025-10-24 22:32:24,356 - INFO - Typing 'Sauce' into ('id', 'first-name')
+2025-10-24 22:32:24,420 - INFO - Typing 'Robot' into ('id', 'last-name')
+2025-10-24 22:32:24,496 - INFO - Typing '12345' into ('id', 'postal-code')
+2025-10-24 22:32:24,561 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:32:24,638 - INFO - Clicking element: ('id', 'finish')
+2025-10-24 22:32:31,021 - INFO - ====== WebDriver manager ======
+2025-10-24 22:32:32,212 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:32:34,131 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:32:35,242 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:32:36,413 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:32:43,987 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:32:44,080 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:32:44,146 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:32:44,263 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:32:44,331 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:32:44,397 - INFO - Clicking element: ('id', 'checkout')
+2025-10-24 22:32:44,466 - INFO - Typing '' into ('id', 'first-name')
+2025-10-24 22:32:44,528 - INFO - Typing 'Robot' into ('id', 'last-name')
+2025-10-24 22:32:44,594 - INFO - Typing '12345' into ('id', 'postal-code')
+2025-10-24 22:32:44,655 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:32:50,990 - INFO - ====== WebDriver manager ======
+2025-10-24 22:32:52,171 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:32:54,255 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:32:57,183 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:32:58,331 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:32:59,359 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:33:05,436 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:33:05,503 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:33:05,619 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:33:05,688 - INFO - Clicking element: ('id', 'checkout')
+2025-10-24 22:33:05,765 - INFO - Typing 'Empty' into ('id', 'first-name')
+2025-10-24 22:33:05,835 - INFO - Typing 'Cart' into ('id', 'last-name')
+2025-10-24 22:33:05,893 - INFO - Typing '00000' into ('id', 'postal-code')
+2025-10-24 22:33:05,955 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:06,034 - INFO - Clicking element: ('id', 'finish')
+2025-10-24 22:33:12,404 - INFO - ====== WebDriver manager ======
+2025-10-24 22:33:13,588 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:33:15,450 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:33:16,585 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:33:17,748 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:33:18,359 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:33:23,015 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:33:23,079 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:33:23,180 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:33:23,243 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:33:23,303 - INFO - Clicking element: ('id', 'checkout')
+2025-10-24 22:33:23,354 - INFO - Typing '' into ('id', 'first-name')
+2025-10-24 22:33:23,402 - INFO - Typing 'Robot' into ('id', 'last-name')
+2025-10-24 22:33:23,455 - INFO - Typing '12345' into ('id', 'postal-code')
+2025-10-24 22:33:23,506 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:23,571 - INFO - Typing '' into ('id', 'first-name')
+2025-10-24 22:33:23,606 - INFO - Typing '' into ('id', 'last-name')
+2025-10-24 22:33:23,652 - INFO - Typing '' into ('id', 'postal-code')
+2025-10-24 22:33:23,689 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:23,741 - INFO - Typing '' into ('id', 'first-name')
+2025-10-24 22:33:23,773 - INFO - Typing 'Robot' into ('id', 'last-name')
+2025-10-24 22:33:23,812 - INFO - Typing '12345' into ('id', 'postal-code')
+2025-10-24 22:33:23,850 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:30,099 - INFO - ====== WebDriver manager ======
+2025-10-24 22:33:31,263 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:33:33,077 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:33:35,611 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:33:36,762 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:33:42,225 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:33:42,321 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:33:42,399 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:33:42,510 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:33:42,574 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:33:42,641 - INFO - Clicking element: ('id', 'checkout')
+2025-10-24 22:33:42,716 - INFO - Typing 'Sauce' into ('id', 'first-name')
+2025-10-24 22:33:42,785 - INFO - Typing '' into ('id', 'last-name')
+2025-10-24 22:33:42,829 - INFO - Typing '12345' into ('id', 'postal-code')
+2025-10-24 22:33:42,890 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:42,967 - INFO - Typing '' into ('id', 'first-name')
+2025-10-24 22:33:43,008 - INFO - Typing '' into ('id', 'last-name')
+2025-10-24 22:33:43,055 - INFO - Typing '' into ('id', 'postal-code')
+2025-10-24 22:33:43,097 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:43,149 - INFO - Typing 'Sauce' into ('id', 'first-name')
+2025-10-24 22:33:43,209 - INFO - Typing '' into ('id', 'last-name')
+2025-10-24 22:33:43,255 - INFO - Typing '12345' into ('id', 'postal-code')
+2025-10-24 22:33:43,312 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:33:49,627 - INFO - ====== WebDriver manager ======
+2025-10-24 22:33:50,798 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:33:53,975 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:33:55,044 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:33:56,197 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:34:03,565 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:34:03,696 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:34:03,762 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:34:03,876 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:34:03,940 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:34:04,004 - INFO - Clicking element: ('id', 'checkout')
+2025-10-24 22:34:04,072 - INFO - Typing 'Sauce' into ('id', 'first-name')
+2025-10-24 22:34:04,141 - INFO - Typing 'Robot' into ('id', 'last-name')
+2025-10-24 22:34:04,202 - INFO - Typing '' into ('id', 'postal-code')
+2025-10-24 22:34:04,252 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:34:04,325 - INFO - Typing '' into ('id', 'first-name')
+2025-10-24 22:34:04,396 - INFO - Typing '' into ('id', 'last-name')
+2025-10-24 22:34:04,437 - INFO - Typing '' into ('id', 'postal-code')
+2025-10-24 22:34:04,484 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:34:04,535 - INFO - Typing 'Sauce' into ('id', 'first-name')
+2025-10-24 22:34:04,590 - INFO - Typing 'Robot' into ('id', 'last-name')
+2025-10-24 22:34:04,651 - INFO - Typing '' into ('id', 'postal-code')
+2025-10-24 22:34:04,693 - INFO - Clicking element: ('id', 'continue')
+2025-10-24 22:34:11,064 - INFO - ====== WebDriver manager ======
+2025-10-24 22:34:12,255 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:34:14,787 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:34:17,964 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:34:19,103 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:34:21,353 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:34:21,449 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:34:21,514 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:34:28,036 - INFO - ====== WebDriver manager ======
+2025-10-24 22:34:29,203 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:34:45,256 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:34:48,156 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:34:49,304 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:34:55,342 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:34:55,437 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:34:55,499 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:35:01,995 - INFO - ====== WebDriver manager ======
+2025-10-24 22:35:03,173 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:35:04,091 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:35:04,916 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:35:06,076 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:35:17,823 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:35:17,920 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:35:17,989 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:35:24,525 - INFO - ====== WebDriver manager ======
+2025-10-24 22:35:25,686 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:35:26,762 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:35:29,198 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:35:30,377 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:35:41,151 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:35:41,253 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:35:41,317 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:35:47,838 - INFO - ====== WebDriver manager ======
+2025-10-24 22:35:49,064 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:35:49,886 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:35:54,115 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:35:55,262 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:35:58,876 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:35:58,968 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:35:59,031 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:36:05,395 - INFO - ====== WebDriver manager ======
+2025-10-24 22:36:06,554 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:36:22,337 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:36:24,400 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:36:25,590 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:36:35,418 - INFO - Typing 'locked_out_user' into ('id', 'user-name')
+2025-10-24 22:36:35,514 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:36:35,579 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:36:41,957 - INFO - ====== WebDriver manager ======
+2025-10-24 22:36:43,132 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:36:45,327 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:36:46,250 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:36:47,415 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:36:54,638 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:36:54,735 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:36:54,798 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:36:54,910 - INFO - Clicking element: ('id', 'react-burger-menu-btn')
+2025-10-24 22:36:54,974 - INFO - Clicking element: ('id', 'logout_sidebar_link')

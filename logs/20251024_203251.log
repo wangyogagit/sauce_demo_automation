@@ -1,0 +1,18 @@
+2025-10-24 20:32:52,031 - INFO - ====== WebDriver manager ======
+2025-10-24 20:32:52,672 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:32:53,393 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:32:53,905 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 20:32:55,147 - INFO - WebDriver initialized
+2025-10-24 20:33:01,491 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 20:33:01,537 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 20:33:01,571 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 20:33:01,637 - INFO - Login successful
+2025-10-24 20:33:07,822 - INFO - ====== WebDriver manager ======
+2025-10-24 20:33:08,430 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:33:08,996 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:33:11,003 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 20:33:12,006 - INFO - WebDriver initialized
+2025-10-24 20:33:20,969 - INFO - Typing 'locked_out_user' into ('id', 'user-name')
+2025-10-24 20:33:21,022 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 20:33:21,057 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 20:33:21,110 - WARNING - Login failed as expected

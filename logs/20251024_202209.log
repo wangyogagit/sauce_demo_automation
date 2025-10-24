@@ -1,0 +1,15 @@
+2025-10-24 20:22:09,174 - INFO - ====== WebDriver manager ======
+2025-10-24 20:22:09,886 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:22:10,790 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:22:11,390 - INFO - There is no [win64] chromedriver "137.0.7151.119" for browser google-chrome "137.0.7151" in cache
+2025-10-24 20:22:11,390 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:22:13,515 - INFO - WebDriver version 137.0.7151.119 selected
+2025-10-24 20:22:13,520 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/137.0.7151.119/win32/chromedriver-win32.zip
+2025-10-24 20:22:13,540 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/137.0.7151.119/win32/chromedriver-win32.zip
+2025-10-24 20:22:14,487 - INFO - Driver downloading response is 200
+2025-10-24 20:22:18,088 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:22:18,771 - INFO - Driver has been saved in cache [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119]
+2025-10-24 20:22:18,905 - INFO - ====== WebDriver manager ======
+2025-10-24 20:22:19,524 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:22:20,125 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:22:20,888 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache

@@ -1,0 +1,14 @@
+2025-10-24 22:27:56,430 - INFO - ====== WebDriver manager ======
+2025-10-24 22:27:57,566 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:27:58,300 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:27:59,249 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 22:28:00,410 - INFO - WebDriver initialized [chrome]
+2025-10-24 22:28:04,457 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 22:28:04,559 - INFO - Typing 'secret_sauce' into ('id', 'password')
+2025-10-24 22:28:04,659 - INFO - Clicking element: ('id', 'login-button')
+2025-10-24 22:28:04,775 - INFO - Clicking element: ('css selector', ".inventory_item:first-child button[data-test*='add-to-cart']")
+2025-10-24 22:28:04,841 - INFO - Clicking element: ('class name', 'shopping_cart_link')
+2025-10-24 22:28:11,193 - INFO - ====== WebDriver manager ======
+2025-10-24 22:28:12,381 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:28:13,359 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 22:28:14,557 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache

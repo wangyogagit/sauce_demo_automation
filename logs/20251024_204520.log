@@ -1,0 +1,13 @@
+2025-10-24 20:45:20,335 - INFO - ====== WebDriver manager ======
+2025-10-24 20:45:20,975 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:45:22,495 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:45:23,235 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 20:45:24,224 - INFO - WebDriver initialized
+2025-10-24 20:45:24,225 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 20:45:36,929 - INFO - ====== WebDriver manager ======
+2025-10-24 20:45:37,585 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:45:38,237 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 20:45:38,952 - INFO - Driver [C:\Users\ypwan\.wdm\drivers\chromedriver\win64\137.0.7151.119\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-24 20:45:39,934 - INFO - WebDriver initialized
+2025-10-24 20:45:39,934 - INFO - Typing 'standard_user' into ('id', 'user-name')
+2025-10-24 20:45:52,596 - INFO - ====== WebDriver manager ======

@@ -1,0 +1,15 @@
+cases:
+  - first: ""
+    last: "Robot"
+    zip: "12345"
+    expected: "First Name is required"
+
+  - first: "Sauce"
+    last: ""
+    zip: "12345"
+    expected: "Last Name is required"
+
+  - first: "Sauce"
+    last: "Robot"
+    zip: ""
+    expected: "Postal Code is required"
