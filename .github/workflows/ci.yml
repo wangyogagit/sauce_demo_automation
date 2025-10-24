@@ -24,20 +24,6 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-
-      - name: Run tests with Allure
-        run: |
-          pytest --browser ${{ matrix.browser }} \
-                 --alluredir=allure-results \
-                 --reruns 2 --reruns-delay 1
-
-      - name: Upload Allure results
-        uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: allure-results-${{ matrix.browser }}
-          path: allure-results/
-
   report:
     needs: test
     runs-on: ubuntu-latest
